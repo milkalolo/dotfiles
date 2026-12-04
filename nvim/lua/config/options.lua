@@ -5,10 +5,14 @@ opt.number = true
 opt.relativenumber = true
 
 -- Indentation
-opt.tabstop = 4
-opt.shiftwidth = 4
+--
+-- normal indentation: 8
+-- proggen indentation: 4
+opt.tabstop = 8
+opt.shiftwidth = 8
 opt.expandtab = true
 opt.smartindent = true
+
 
 -- Search
 opt.ignorecase = true
